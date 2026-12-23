@@ -1,0 +1,435 @@
+{
+  "schema_version": "v4_3_freeze_v1",
+  "frozen_utc": "2026-12-22T15:27:48Z",
+  "protocol_statement": "Cryptographic lock of all model weights, validation-only scalar temperatures (Pakistan+Mekong), and classical/index thresholds BEFORE accessing or downloading External E7 flood data. ZERO threshold tuning or hyperparameter modification permitted on External E7.",
+  "external_e7_preexisting_tensors_at_freeze": false,
+  "total_frozen_deep_checkpoints": 30,
+  "deep_models": {
+    "Ours_Full_Published": {
+      "source": "v2",
+      "alias": null,
+      "modes": [
+        "s1_only",
+        "s1_s2_cloud_filtered"
+      ],
+      "decision_threshold": 0.5,
+      "val_calibration_events": [
+        "Pakistan",
+        "Mekong"
+      ],
+      "seeds": {
+        "42": {
+          "checkpoint_path": "outputs/checkpoints_v2/Ours_Full_seed42.pt",
+          "sha256": "79b6011f0bebad77035fdedddc967919dd46cb83224f41f540acb2ec4f29dd8f",
+          "size_bytes": 152830549,
+          "n_state_params": 38147614,
+          "T_s1": 0.86941,
+          "T_mm": 0.70148
+        },
+        "43": {
+          "checkpoint_path": "outputs/checkpoints_v2/Ours_Full_seed43.pt",
+          "sha256": "2cb6ef370652f554fcdbe84b01eb07f544b2386fe094fdc4b2f337f897b3b6ec",
+          "size_bytes": 152830549,
+          "n_state_params": 38147614,
+          "T_s1": 0.85699,
+          "T_mm": 0.75591
+        },
+        "44": {
+          "checkpoint_path": "outputs/checkpoints_v2/Ours_Full_seed44.pt",
+          "sha256": "9cdc77a21df2f6ce7fec0e9c767a5cb830d4fec01da1f3cf0a6b1f75be1517c6",
+          "size_bytes": 152830549,
+          "n_state_params": 38147614,
+          "T_s1": 0.93938,
+          "T_mm": 0.74175
+        }
+      }
+    },
+    "G0_NoGraph": {
+      "source": "v2",
+      "alias": "Ours_A3",
+      "modes": [
+        "s1_only",
+        "s1_s2_cloud_filtered"
+      ],
+      "decision_threshold": 0.5,
+      "val_calibration_events": [
+        "Pakistan",
+        "Mekong"
+      ],
+      "seeds": {
+        "42": {
+          "checkpoint_path": "outputs/checkpoints_v2/Ours_A3_seed42.pt",
+          "sha256": "e35eaeeacccbf4a7b67a162aad2ece11258fc32d2ef8376f7f09fe58aea12492",
+          "size_bytes": 150889579,
+          "n_state_params": 37670909,
+          "T_s1": 0.86092,
+          "T_mm": 0.68462
+        },
+        "43": {
+          "checkpoint_path": "outputs/checkpoints_v2/Ours_A3_seed43.pt",
+          "sha256": "bbd4ec24877bff7c039ef03f6e43af211210a26042bb1e7c56295244640d8f49",
+          "size_bytes": 150889579,
+          "n_state_params": 37670909,
+          "T_s1": 0.91768,
+          "T_mm": 0.66101
+        },
+        "44": {
+          "checkpoint_path": "outputs/checkpoints_v2/Ours_A3_seed44.pt",
+          "sha256": "edc0fa1a8fc258a4181066bc1d5e70ad0afaada0e61922fbacd1fb0689645b09",
+          "size_bytes": 150889579,
+          "n_state_params": 37670909,
+          "T_s1": 0.96157,
+          "T_mm": 0.62731
+        }
+      }
+    },
+    "G1_Unconditional_U1": {
+      "source": "v4_2_e2",
+      "alias": null,
+      "modes": [
+        "s1_only",
+        "s1_s2_cloud_filtered"
+      ],
+      "decision_threshold": 0.5,
+      "val_calibration_events": [
+        "Pakistan",
+        "Mekong"
+      ],
+      "seeds": {
+        "42": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/G1_Unconditional_U1_seed42.pt",
+          "sha256": "1eb65f0a1d07af3eac38c0a618e2a5a32a19fd0738a42e7282bd867ad000a594",
+          "size_bytes": 152836703,
+          "n_state_params": 38147614,
+          "T_s1": 0.8580210435367017,
+          "T_mm": 0.6818367615718295
+        },
+        "43": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/G1_Unconditional_U1_seed43.pt",
+          "sha256": "fad973adb5435df3fb0c3706b0833cd3e8bc6a97b7bcf5ef09fc98af6e2ef774",
+          "size_bytes": 152836703,
+          "n_state_params": 38147614,
+          "T_s1": 0.7449411401403642,
+          "T_mm": 0.58611564554723
+        },
+        "44": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/G1_Unconditional_U1_seed44.pt",
+          "sha256": "abf3c45daf623733b41d610121e5ea9e4ea8a9569407e80914506eefed2db135",
+          "size_bytes": 152836703,
+          "n_state_params": 38147614,
+          "T_s1": 0.8438651959594673,
+          "T_mm": 0.5904644787140946
+        }
+      }
+    },
+    "G3_VarianceOnly": {
+      "source": "v4_2_e2",
+      "alias": null,
+      "modes": [
+        "s1_only",
+        "s1_s2_cloud_filtered"
+      ],
+      "decision_threshold": 0.5,
+      "val_calibration_events": [
+        "Pakistan",
+        "Mekong"
+      ],
+      "seeds": {
+        "42": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/G3_VarianceOnly_seed42.pt",
+          "sha256": "8ea5f30b59b890d317ccbf3d70f170e63bf2a787897e718ee2c6e9371af21376",
+          "size_bytes": 152834331,
+          "n_state_params": 38147614,
+          "T_s1": 0.7511746317915542,
+          "T_mm": 0.6030870830460024
+        },
+        "43": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/G3_VarianceOnly_seed43.pt",
+          "sha256": "a445e408b2d062f8076e442871c91ac04582dc65db5cc3298969f0c5138000c2",
+          "size_bytes": 152834331,
+          "n_state_params": 38147614,
+          "T_s1": 0.7983102644336847,
+          "T_mm": 0.6353328989330794
+        },
+        "44": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/G3_VarianceOnly_seed44.pt",
+          "sha256": "bfb4bfff1217ae55c6ea67e98c9589b0189b0aa2617a25355933df404be07842",
+          "size_bytes": 152834331,
+          "n_state_params": 38147614,
+          "T_s1": 0.7977400869428753,
+          "T_mm": 0.5498781513151422
+        }
+      }
+    },
+    "E4_Sand_Only": {
+      "source": "v4_2_e4",
+      "alias": null,
+      "modes": [
+        "s1_only",
+        "s1_s2_cloud_filtered"
+      ],
+      "decision_threshold": 0.5,
+      "val_calibration_events": [
+        "Pakistan",
+        "Mekong"
+      ],
+      "seeds": {
+        "42": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/E4_Sand_Only_seed42.pt",
+          "sha256": "a993e4916699754bd4ac426ffea6d6d9712f160e330a937a7e62717ea55c639c",
+          "size_bytes": 150892591,
+          "n_state_params": 37670909,
+          "T_s1": 0.741098599494224,
+          "T_mm": 0.5889414691472071
+        },
+        "43": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/E4_Sand_Only_seed43.pt",
+          "sha256": "14e5007f723908b20b039a5bcbf3b338d11a5dbdb1a281d00091d38ad6ee793e",
+          "size_bytes": 150892591,
+          "n_state_params": 37670909,
+          "T_s1": 0.7788831887881635,
+          "T_mm": 0.5719441532164764
+        },
+        "44": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/E4_Sand_Only_seed44.pt",
+          "sha256": "f3e038467b52a83aaffd6e0889170f5a38c47cc53fddc059c65317d5bcf066c6",
+          "size_bytes": 150892591,
+          "n_state_params": 37670909,
+          "T_s1": 0.8182714780034619,
+          "T_mm": 0.5290692280639004
+        }
+      }
+    },
+    "D2_SegFormer_B2": {
+      "source": "v2",
+      "alias": null,
+      "modes": [
+        "s1_only",
+        "s1_s2_cloud_filtered"
+      ],
+      "decision_threshold": 0.5,
+      "val_calibration_events": [
+        "Pakistan",
+        "Mekong"
+      ],
+      "seeds": {
+        "42": {
+          "checkpoint_path": "outputs/checkpoints_v2/D2_SegFormer_B2_seed42.pt",
+          "sha256": "ff8fe77f314a967736c6da1d2d961af093346d1a69785ad7ae91ff1c05ac21cd",
+          "size_bytes": 99280555,
+          "n_state_params": 24785602,
+          "T_s1": 1.671284659715001,
+          "T_mm": 1.4324390389223312
+        },
+        "43": {
+          "checkpoint_path": "outputs/checkpoints_v2/D2_SegFormer_B2_seed43.pt",
+          "sha256": "4056adc58b50bce7418182af64ef615873577795d357bbe65bf06856efa6e372",
+          "size_bytes": 99280555,
+          "n_state_params": 24785602,
+          "T_s1": 1.6587021906806796,
+          "T_mm": 1.425260630064764
+        },
+        "44": {
+          "checkpoint_path": "outputs/checkpoints_v2/D2_SegFormer_B2_seed44.pt",
+          "sha256": "78866f396fe212eda4ef149a3b004a467e087d50cd57170d4c7ed1e7fa685355",
+          "size_bytes": 99280555,
+          "n_state_params": 24785602,
+          "T_s1": 1.6593362070941617,
+          "T_mm": 1.4701551239800108
+        }
+      }
+    },
+    "D3_ConvNeXt_UPerNet": {
+      "source": "v2",
+      "alias": null,
+      "modes": [
+        "s1_only",
+        "s1_s2_cloud_filtered"
+      ],
+      "decision_threshold": 0.5,
+      "val_calibration_events": [
+        "Pakistan",
+        "Mekong"
+      ],
+      "seeds": {
+        "42": {
+          "checkpoint_path": "outputs/checkpoints_v2/D3_ConvNeXt_UPerNet_seed42.pt",
+          "sha256": "0e98fd093f334779ecd02584dd868176da16a973129a3700aef83a2c1c9ca187",
+          "size_bytes": 148436371,
+          "n_state_params": 37080749,
+          "T_s1": 1.5730173886714827,
+          "T_mm": 1.3833340363552504
+        },
+        "43": {
+          "checkpoint_path": "outputs/checkpoints_v2/D3_ConvNeXt_UPerNet_seed43.pt",
+          "sha256": "d6b5c26fdbc1175db5a49de91f0863d4313c5e74169e3511e2ae8d8e5950252c",
+          "size_bytes": 148436371,
+          "n_state_params": 37080749,
+          "T_s1": 1.4552740652744218,
+          "T_mm": 1.3973868761917498
+        },
+        "44": {
+          "checkpoint_path": "outputs/checkpoints_v2/D3_ConvNeXt_UPerNet_seed44.pt",
+          "sha256": "5612f0e2323705014a47634425403082ecef899a0972e23efe6d846027590b5d",
+          "size_bytes": 148436371,
+          "n_state_params": 37080749,
+          "T_s1": 1.4717969287573769,
+          "T_mm": 1.3333430385646863
+        }
+      }
+    },
+    "D1_ResUNet_Pre": {
+      "source": "v2",
+      "alias": null,
+      "modes": [
+        "s1_only",
+        "s1_s2_cloud_filtered"
+      ],
+      "decision_threshold": 0.5,
+      "val_calibration_events": [
+        "Pakistan",
+        "Mekong"
+      ],
+      "seeds": {
+        "42": {
+          "checkpoint_path": "outputs/checkpoints_v2/D1_ResUNet_Pre_seed42.pt",
+          "sha256": "48d47ecf3ba34b97e2d813b12d908e178afb57a1a70ca805c372b3bad07b6fcc",
+          "size_bytes": 98177135,
+          "n_state_params": 24518143,
+          "T_s1": 1.150309365700656,
+          "T_mm": 1.01163861642975
+        },
+        "43": {
+          "checkpoint_path": "outputs/checkpoints_v2/D1_ResUNet_Pre_seed43.pt",
+          "sha256": "ad0a8b98f12302e0d0662b6c2da8ad5a50912c31542e9346f05f0e3cf5aa2d4f",
+          "size_bytes": 98177135,
+          "n_state_params": 24518143,
+          "T_s1": 1.3817747004294132,
+          "T_mm": 1.1487421268583033
+        },
+        "44": {
+          "checkpoint_path": "outputs/checkpoints_v2/D1_ResUNet_Pre_seed44.pt",
+          "sha256": "b43e67228e61e6b962e6bf8bfd99ad13bd564394a986d0c02f01e6b6db4e15fa",
+          "size_bytes": 98177135,
+          "n_state_params": 24518143,
+          "T_s1": 1.33641079715201,
+          "T_mm": 1.1640955789848138
+        }
+      }
+    },
+    "D4_RS_Foundation": {
+      "source": "v2",
+      "alias": null,
+      "modes": [
+        "s1_only",
+        "s1_s2_cloud_filtered"
+      ],
+      "decision_threshold": 0.5,
+      "val_calibration_events": [
+        "Pakistan",
+        "Mekong"
+      ],
+      "seeds": {
+        "42": {
+          "checkpoint_path": "outputs/checkpoints_v2/D4_RS_Foundation_seed42.pt",
+          "sha256": "47942aa4c574592f10b8ac59ab327907ddcbbfa1e435cfd8d6ea8e150143a0f4",
+          "size_bytes": 468354636,
+          "n_state_params": 117065025,
+          "T_s1": 1.367602975104573,
+          "T_mm": 1.1509767515383253
+        },
+        "43": {
+          "checkpoint_path": "outputs/checkpoints_v2/D4_RS_Foundation_seed43.pt",
+          "sha256": "25794071280368c8d996eb5e820985e88232b6c3585d03102fd3475c5d140cb2",
+          "size_bytes": 468354636,
+          "n_state_params": 117065025,
+          "T_s1": 1.4724644674502603,
+          "T_mm": 1.2595998421917038
+        },
+        "44": {
+          "checkpoint_path": "outputs/checkpoints_v2/D4_RS_Foundation_seed44.pt",
+          "sha256": "c019f14e91000c9bfb0f8213cfd3711fe6424f635588143365de19544ab7e9a4",
+          "size_bytes": 468354636,
+          "n_state_params": 117065025,
+          "T_s1": 1.5936498911401131,
+          "T_mm": 1.279247600760261
+        }
+      }
+    },
+    "Opt2_S2_SegFormer_B2": {
+      "source": "v4_2_e6_opt2",
+      "alias": null,
+      "modes": [
+        "s1_s2_cloud_filtered"
+      ],
+      "decision_threshold": 0.5,
+      "val_calibration_events": [
+        "Pakistan",
+        "Mekong"
+      ],
+      "seeds": {
+        "42": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/Opt2_S2_SegFormer_B2_seed42.pt",
+          "sha256": "0352c6cbc5064d26b8a5406d7ee2c56ffe9ed977f86af96528861a40d68442f2",
+          "size_bytes": 99193519,
+          "n_state_params": 24763650,
+          "T_s1": null,
+          "T_mm": 1.6141088814191291
+        },
+        "43": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/Opt2_S2_SegFormer_B2_seed43.pt",
+          "sha256": "e96294b0678edef0d6db48da2fbe68b701163483b5818c3df44deb34d9121d05",
+          "size_bytes": 99194581,
+          "n_state_params": 24763650,
+          "T_s1": null,
+          "T_mm": 0.9669457658602636
+        },
+        "44": {
+          "checkpoint_path": "outputs/checkpoints_v4_2/Opt2_S2_SegFormer_B2_seed44.pt",
+          "sha256": "3eb61bb0662dc578b6101cf29ba9b18feb77e22e677e3f56d2ae2dcb326f44fa",
+          "size_bytes": 99194581,
+          "n_state_params": 24763650,
+          "T_s1": null,
+          "T_mm": 1.5493759758472079
+        }
+      }
+    }
+  },
+  "classical_and_index_models": {
+    "B2_BiTemp_CD": {
+      "bitemp_dvv_db": -5.75,
+      "bitemp_dvh_db": -6.0,
+      "hand_max_m": 15.0,
+      "calibration_source": "Sen1Floods11 train/val (outputs/tables/v2_classical_baselines.json)"
+    },
+    "SAR_ADFI_CD_HAND": {
+      "tau_adfi": -2.0,
+      "tau_vv_db": -16.0,
+      "hand_max_m": 15.0,
+      "focal_median_px": 3,
+      "val_logistic_weights_adfi_vv_bias": [
+        -0.10857331144807403,
+        -0.19674016214731738,
+        -4.797972782276649
+      ],
+      "calibration_source": "Sen1Floods11 train threshold + val logistic (v4_2_04_e6_fairness_baselines.py)"
+    },
+    "SAR_ADFI_PublishedDefault": {
+      "tau_adfi": -14.0,
+      "tau_vv_db": -15.0,
+      "hand_max_m": null,
+      "focal_median_px": 0,
+      "val_logistic_weights_adfi_vv_bias": [
+        -0.10857331144807403,
+        -0.19674016214731738,
+        -4.797972782276649
+      ],
+      "calibration_source": "Zhang et al. (2026) RSE published default"
+    },
+    "Opt1_MNDWI_Thresh": {
+      "tau_mndwi": 0.22,
+      "val_logistic_slope_a": 14.157,
+      "calibration_source": "Sen1Floods11 train threshold + val logistic (v4_2_04_e6_fairness_baselines.py)"
+    }
+  }
+}

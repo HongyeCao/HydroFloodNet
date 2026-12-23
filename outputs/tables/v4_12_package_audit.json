@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "flat_files_count": 33,
+  "flat_subdirs_count": 0,
+  "standalone_builds": {
+    "manuscript_flat.tex": "OK",
+    "manuscript_double_blind.tex": "OK",
+    "Title_Page.tex": "OK",
+    "Cover_Letter_RSE.tex": "OK",
+    "Cover_Letter_ISPRS.tex": "OK",
+    "Declaration_of_Interest.tex": "OK"
+  },
+  "double_blind_zero_leak": true,
+  "release_checksummed_files": 144
+}

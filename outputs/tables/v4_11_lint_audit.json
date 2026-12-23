@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "abstract_words": 237,
+  "main_body_words": 8834,
+  "si_body_words": 1011,
+  "highlights_count": 4,
+  "highlights_char_lengths": [
+    80,
+    73,
+    76,
+    79
+  ],
+  "references_total": 79,
+  "references_cited_in_main": 79,
+  "references_http200": 79,
+  "references_2022_2026": 66,
+  "references_2022_2026_pct": 83.5,
+  "main_figures_exact_1_to_16": true,
+  "si_figures_exact_1_to_12": true,
+  "manuscript_pdf": {
+    "returncode": 0,
+    "pages": 44,
+    "min_page_margin_pt": 22.5,
+    "undefined_citations": [],
+    "undefined_references": [],
+    "overfull_hbox_gt18pt": [],
+    "references_start_page": 38,
+    "last_figure_page": 33
+  },
+  "si_pdf": {
+    "returncode": 0,
+    "pages": 19,
+    "min_page_margin_pt": 29.6,
+    "undefined_citations": [],
+    "undefined_references": [],
+    "overfull_hbox_gt18pt": []
+  },
+  "warnings": [],
+  "failures": []
+}

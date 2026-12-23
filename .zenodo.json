@@ -1,0 +1,21 @@
+{
+  "title": "HydroFloodNet: Code, Frozen Checkpoints Manifest, Ledgers, and Source Data for Observation-reliability-gated hydro-terrain graph learning for cross-event flood mapping with Sentinel-1 and Sentinel-2",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Cao, Hongye",
+      "affiliation": "School of Geography and Environment, Xianyang Normal University; College of Geological Engineering and Geomatics, Chang'an University",
+      "orcid": "0009-0005-9729-1207"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "flood mapping",
+    "Sentinel-1 SAR",
+    "Sentinel-2",
+    "terrain-conditioned graph neural network",
+    "multi-year harmonic SAR baseline",
+    "Copernicus Global Flood Monitoring",
+    "Remote Sensing of Environment"
+  ]
+}

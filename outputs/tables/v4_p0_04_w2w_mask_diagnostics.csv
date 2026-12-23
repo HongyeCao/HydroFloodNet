@@ -1,0 +1,4 @@
+site_id,total_px,full_valid_s2_pct,gfm_swath_valid_pct,gfm_excl_flagged_pct,gfm_common_valid_pct,jrc_occ80_pct,jrc_occ50_npz_pct,gfm_ref_water_pct,s2_total_water_in_full_pct,s2_temp_flood_in_full_jrc80_pct,s2_temp_flood_in_common_jrc80_pct,s2_water_lost_to_gfm_excl_pct
+W2W_Arid_Morocco_2024,6553600,100.0,100.0,87.13,12.87,0.0,0.0,0.19,4.63,4.63,13.22,63.26
+W2W_Crop_Thessaly_EMSR692,6553600,99.73,99.68,49.97,49.67,0.0,0.04,0.06,17.88,17.88,34.42,4.15
+W2W_River_Guaiba_2024,6553600,99.98,100.0,34.53,65.47,15.54,16.11,15.88,68.54,62.79,78.07,20.55

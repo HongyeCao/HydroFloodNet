@@ -1,0 +1,108 @@
+# Experiment Configuration: Physics-Guided Multimodal Flood Mapping (RSE / ISPRS)
+# Drives scripts/03_train_ablation.py with strict OOD geographic splits and deterministic seeds.
+
+environment:
+  conda_env: "rse_flood"
+  python_executable: "/home/hong1233718/miniconda3/envs/rse_flood/bin/python"
+
+experiment:
+  name: "hydro_flood_ood_ablation"
+  target_journal: "Remote Sensing of Environment (RSE)"
+  seed: 42
+  cudnn_deterministic: true
+  cudnn_benchmark: false
+  use_deterministic_algorithms: true
+  deterministic_warn_only: true  # Required for CUDA sparse.mm / scatter_add backward kernels
+
+paths:
+  workspace_root: "/mnt/e/rse_hydro_flood_mapping"
+  processed_dir: "data/processed"
+  catalog_csv: "data/processed/chip_catalog.csv"
+  splits_json: "data/processed/ood_splits.json"
+  fastcache_dir: "/tmp/rse_flood_fastcache/processed"
+  checkpoints_dir: "outputs/checkpoints"
+  tables_dir: "outputs/tables"
+  ood_metrics_ledger: "outputs/tables/ood_metrics_ledger.csv"
+  val_metrics_ledger: "outputs/tables/val_metrics_ledger.csv"
+  wilcoxon_tests_csv: "outputs/tables/wilcoxon_tests.csv"
+  calibration_bins_csv: "outputs/tables/calibration_bins.csv"
+  training_history_csv: "outputs/tables/training_history.csv"
+  summary_json: "outputs/tables/phase3_summary.json"
+
+data:
+  ensure_fastcache: true
+  train_crop_size: 384          # Random 384x384 spatial crop during training; full 512x512 at val/test
+  eval_crop_size: null          # Full 512x512 native chip evaluation
+  batch_size: 4
+  eval_batch_size: 4
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true
+  cloud_filter_threshold: 0.50  # Hard mask S2 pixels with s2_cloud_prob >= threshold during cloud-filtered S2 mode
+
+model:
+  channels: [32, 64, 128, 256]
+  graph_layers: 2
+  dropout: 0.10
+
+training:
+  epochs: 25
+  early_stopping_patience: 8
+  optimizer: "adamw"
+  lr: 0.0004
+  min_lr: 0.00001
+  weight_decay: 0.0001
+  warmup_epochs: 2
+  grad_clip_norm: 1.0
+  amp: true
+  amp_dtype: "bfloat16"         # Native hardware BF16 on RTX 5060 Ti (compute capability 12.0)
+  selection_metric: "iou"       # Select best checkpoint on held-out geographic validation events (Mekong, Pakistan)
+  prob_threshold: 0.50
+
+loss:
+  bce_weight: 0.55
+  dice_weight: 0.45
+  pos_weight: null              # Unweighted BCE preserves posterior probability calibration (ECE / Brier)
+  tau_elev: 0.02
+  gamma1: 15.0
+  gamma2: 0.25
+  sm_thresh: 0.20
+  hand_thresh: 15.0
+  mono_stride: 2
+  ignore_index: -1
+
+evaluation:
+  ece_bins: 15
+  prob_threshold: 0.50
+  inference_modes:
+    - "s1_s2_cloud_filtered"
+    - "s1_only"
+  wilcoxon_alpha: 0.05
+  upland_hand_thresh: 15.0
+  arid_sm_thresh: 0.20
+
+ablation_matrix:
+  M0:
+    mode: "M0"
+    description: "S1-only ResUNet baseline"
+    s2_dropout_prob: 0.0
+    lambda_mono: 0.0
+    lambda_arid: 0.0
+  M1:
+    mode: "M1"
+    description: "S1 + S2 + terrain naive channel concatenation"
+    s2_dropout_prob: 0.25
+    lambda_mono: 0.0
+    lambda_arid: 0.0
+  M2:
+    mode: "M2"
+    description: "M1 + Adaptive cloud-aware fusion + Water-Cloud LAI & Antecedent SM gating + arid penalty"
+    s2_dropout_prob: 0.25
+    lambda_mono: 0.0
+    lambda_arid: 0.50
+  M3:
+    mode: "M3"
+    description: "M2 + Multi-scale Directed Hydrological Graph & hydraulic monotonicity loss (Full Model)"
+    s2_dropout_prob: 0.25
+    lambda_mono: 0.20
+    lambda_arid: 0.50
