@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use HydroFloodNet or its cryptographic pre-unseal benchmark manifests, please cite this work."
+title: "HydroFloodNet: Physics-guided Sentinel-1/2 fusion with harmonic radar invariants and cycle-free terrain graphs for cross-disaster flood mapping"
+authors:
+  - family-names: "Cao"
+    given-names: "Hongye"
+    orcid: "https://orcid.org/0009-0005-9729-1207"
+    affiliation: "School of Geography and Environment, Xianyang Normal University; College of Geological Engineering and Geomatics, Chang'an University"
+    email: "caohy@chd.edu.cn"
+repository-code: "https://github.com/HongyeCao/HydroFloodNet"
+url: "https://github.com/HongyeCao/HydroFloodNet"
+license: MIT
+version: "5.0.0"
+date-released: "2026-12-26"
+keywords:
+  - all-weather flood mapping
+  - Sentinel-1
+  - Sentinel-2
+  - ridge-harmonic radar baseline
+  - directed acyclic hydrological graph
+  - sensor asynchrony

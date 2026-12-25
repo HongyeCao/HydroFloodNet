@@ -1,0 +1,5 @@
+gpu,model,mode,batch_size,n_params_inf_m,total_81tile_p50_ms,ms_per_tile_p50,throughput_km2_per_s,peak_vram_mb,n_nan_px
+NVIDIA GeForce RTX 5060 Ti,M4_HydroFloodNet_V5,s1_only,4,19.568,2391.7,29.53,274.0,748.2,0
+NVIDIA GeForce RTX 5060 Ti,M4_HydroFloodNet_V5,s1_only,8,19.568,2362.4,29.17,277.4,1378.8,0
+NVIDIA GeForce RTX 5060 Ti,M4_HydroFloodNet_V5,s1_s2_cloud_filtered,4,19.568,4058.9,50.11,161.5,1260.1,0
+NVIDIA GeForce RTX 5060 Ti,M4_HydroFloodNet_V5,s1_s2_cloud_filtered,8,19.568,4036.5,49.83,162.4,2388.6,0

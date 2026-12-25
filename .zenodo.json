@@ -1,6 +1,7 @@
 {
-  "title": "HydroFloodNet: Code, Frozen Checkpoints Manifest, Ledgers, and Source Data for Observation-reliability-gated hydro-terrain graph learning for cross-event flood mapping with Sentinel-1 and Sentinel-2",
+  "title": "HydroFloodNet: Physics-guided Sentinel-1/2 fusion with harmonic radar invariants and cycle-free terrain graphs for cross-disaster flood mapping",
   "upload_type": "software",
+  "description": "Official PyTorch and Google Earth Engine implementation, evaluation ledgers, and cryptographic SHA-256 pre-unseal verification manifests for HydroFloodNet (19.63M inference parameters).",
   "creators": [
     {
       "name": "Cao, Hongye",
@@ -10,12 +11,11 @@
   ],
   "license": "MIT",
   "keywords": [
-    "flood mapping",
-    "Sentinel-1 SAR",
-    "Sentinel-2",
-    "terrain-conditioned graph neural network",
-    "multi-year harmonic SAR baseline",
-    "Copernicus Global Flood Monitoring",
-    "Remote Sensing of Environment"
+    "All-weather flood mapping",
+    "Sentinel-1/2 fusion",
+    "Ridge-harmonic radar baseline",
+    "Directed acyclic hydrological graph",
+    "Sensor asynchrony",
+    "Operational negative controls"
   ]
 }

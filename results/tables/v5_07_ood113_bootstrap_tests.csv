@@ -1,0 +1,17 @@
+mode,model_A,model_B,delta_pooled_temp_iou,ci95_low,ci95_high,p_raw,p_holm
+s1_only,M4_HydroFloodNet_V5,M0_Causal90d_LeanBase,0.07624,0.04465,0.1058,0.0002,0.0016
+s1_only,M4_HydroFloodNet_V5,M1_Harmonic10ch_Base,0.00999,-0.00043,0.02057,0.0592,0.1776
+s1_only,M4_HydroFloodNet_V5,M2_Harmonic_EdgeDAG,-0.00089,-0.00484,0.00342,0.6688,0.6688
+s1_only,M4_HydroFloodNet_V5,M2b_PureDEM_Supernode,0.00687,0.00078,0.01311,0.0236,0.0944
+s1_only,M4_HydroFloodNet_V5,M3_Harmonic_EdgeDAG_FFT,0.00871,0.00329,0.0143,0.0012,0.006
+s1_only,M4_HydroFloodNet_V5,M4_Scratch,0.01776,0.0075,0.02836,0.0004,0.0024
+s1_only,M4_HydroFloodNet_V5,SegFormer_B2_V5_10ch,0.03628,0.01749,0.05714,0.0002,0.0016
+s1_only,M4_HydroFloodNet_V5,ConvNeXt_UPerNet_V5_10ch,0.00979,-0.00171,0.02313,0.0924,0.1848
+s1_s2_cloud_filtered,M4_HydroFloodNet_V5,M0_Causal90d_LeanBase,0.00404,-0.0101,0.01704,0.5248,0.5248
+s1_s2_cloud_filtered,M4_HydroFloodNet_V5,M1_Harmonic10ch_Base,-0.02438,-0.03975,-0.01297,0.0002,0.0016
+s1_s2_cloud_filtered,M4_HydroFloodNet_V5,M2_Harmonic_EdgeDAG,-0.02815,-0.04276,-0.01729,0.0002,0.0016
+s1_s2_cloud_filtered,M4_HydroFloodNet_V5,M2b_PureDEM_Supernode,-0.02645,-0.04086,-0.01585,0.0002,0.0016
+s1_s2_cloud_filtered,M4_HydroFloodNet_V5,M3_Harmonic_EdgeDAG_FFT,-0.02724,-0.03983,-0.01794,0.0002,0.0016
+s1_s2_cloud_filtered,M4_HydroFloodNet_V5,M4_Scratch,0.05737,0.0435,0.07583,0.0002,0.0016
+s1_s2_cloud_filtered,M4_HydroFloodNet_V5,SegFormer_B2_V5_10ch,0.05484,0.0389,0.07721,0.0002,0.0016
+s1_s2_cloud_filtered,M4_HydroFloodNet_V5,ConvNeXt_UPerNet_V5_10ch,0.04271,0.02808,0.06212,0.0002,0.0016

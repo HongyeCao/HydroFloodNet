@@ -1,7 +1,0 @@
-seed,precision,max_abs_logit_diff_zero_s2,max_abs_prob_diff_zero_s2,max_abs_logit_diff_cloud_s2,max_abs_logit_diff_explicit_opt_fusion_nobypass,max_abs_prob_diff_explicit_opt_fusion_nobypass,pass_lt_1e6
-42,fp32,0.0,0.0,0.0,0.0,0.0,True
-42,bf16,0.0,0.0,0.0,0.0,0.0,True
-43,fp32,0.0,0.0,0.0,0.0,0.0,True
-43,bf16,0.0,0.0,0.0,0.0,0.0,True
-44,fp32,0.0,0.0,0.0,0.0,0.0,True
-44,bf16,0.0,0.0,0.0,0.0,0.0,True

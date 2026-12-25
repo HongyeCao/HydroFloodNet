@@ -1,0 +1,4 @@
+model_name,seed,parent_m4b_ckpt,alpha_arid_phys,alpha_stat_phys,n_params_total,n_params_inference,val58_s1_temp_iou,val58_mm_temp_iou,val58_synth_dry_fpr,T_s1,T_mm,invariants,elapsed_s,saved_utc
+M4c_HydroFloodNet_V5,42,outputs/checkpoints_v5/M4b_HydroFloodNet_V5_seed42.pt,7.5,5.5,19904532,19627379,0.69971,0.87475,0.01011,1.37968,0.9288,"{'bn': 0, 'v_opt0_fp32': 0.0, 'v_opt0_bf16': 0.0, 'g_async_dt0': 1.0}",19.9,2026-12-25T11:34:55Z
+M4c_HydroFloodNet_V5,43,outputs/checkpoints_v5/M4b_HydroFloodNet_V5_seed43.pt,7.5,5.5,19904532,19627379,0.69988,0.87078,0.01104,1.31067,0.89513,"{'bn': 0, 'v_opt0_fp32': 0.0, 'v_opt0_bf16': 0.0, 'g_async_dt0': 1.0}",12.0,2026-12-25T11:35:07Z
+M4c_HydroFloodNet_V5,44,outputs/checkpoints_v5/M4b_HydroFloodNet_V5_seed44.pt,7.5,5.5,19904532,19627379,0.69705,0.86925,0.00907,1.41152,0.94915,"{'bn': 0, 'v_opt0_fp32': 0.0, 'v_opt0_bf16': 0.0, 'g_async_dt0': 1.0}",11.6,2026-12-25T11:35:20Z

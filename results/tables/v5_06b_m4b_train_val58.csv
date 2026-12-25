@@ -1,0 +1,4 @@
+model_name,seed,parent_m3_ckpt,alpha_arid_phys,n_trainable_async_params,n_params_total,n_params_inference,best_epoch,best_val58_s1_temp_iou,best_val58_mm_temp_iou,T_s1,T_mm,elapsed_s,saved_utc
+M4b_HydroFloodNet_V5,42,outputs/checkpoints_v5/M3_Harmonic_EdgeDAG_FFT_seed42.pt,6.5,61442,19904532,19627379,1,0.68794,0.87481,1.32207,0.9289,140.1,2026-12-25T10:40:40Z
+M4b_HydroFloodNet_V5,43,outputs/checkpoints_v5/M3_Harmonic_EdgeDAG_FFT_seed43.pt,6.5,61442,19904532,19627379,1,0.68675,0.87084,1.25849,0.89537,131.2,2026-12-25T10:42:56Z
+M4b_HydroFloodNet_V5,44,outputs/checkpoints_v5/M3_Harmonic_EdgeDAG_FFT_seed44.pt,6.5,61442,19904532,19627379,5,0.68886,0.86942,1.34431,0.94913,140.3,2026-12-25T10:45:20Z

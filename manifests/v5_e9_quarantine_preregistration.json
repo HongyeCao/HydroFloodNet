@@ -1,0 +1,64 @@
+{
+  "schema_version": "v5_e9_quarantine_v1",
+  "preregistered_utc": "2026-12-25T06:55:00Z",
+  "quarantine_status": "LOCKED_PRE_WEIGHT_FREEZE",
+  "zero_bytes_downloaded": true,
+  "protocol_rule": "Strictly forbidden to download, export, inspect pixels, or query GEE imagery for any E9 event until ALL V5 model checkpoints and validation temperatures are cryptographically frozen in outputs/tables/v5_frozen_models_manifest.json (Stage V5-4).",
+  "disjointness_guarantee": "All 6 countries are 100% disjoint from Sen1Floods11 (12 countries), W2W E8 (Morocco, Greece, Brazil), External E7 (Cameroon, Mozambique, Italy, Romania, France, Germany, Poland, Mexico), and Dry_Control_16.",
+  "candidate_events": [
+    {
+      "event_id": "E9_Austria_EMSR755",
+      "emsr_candidates": ["EMSR755", "EMSR757"],
+      "country": "Austria",
+      "continent": "Europe",
+      "event_window": "2024-09",
+      "target_biome_stratum": "temperate_riverine_periurban",
+      "expected_ref_sensor": "COSMO-SkyMed / TerraSAR-X / PAZ X-SAR"
+    },
+    {
+      "event_id": "E9_Czechia_EMSR754",
+      "emsr_candidates": ["EMSR754"],
+      "country": "Czechia",
+      "continent": "Europe",
+      "event_window": "2024-09",
+      "target_biome_stratum": "agricultural_periurban_floodplain",
+      "expected_ref_sensor": "X-SAR / VHR Optical CEMS DEL"
+    },
+    {
+      "event_id": "E9_Slovakia_EMSR764",
+      "emsr_candidates": ["EMSR764"],
+      "country": "Slovakia",
+      "continent": "Europe",
+      "event_window": "2024-09",
+      "target_biome_stratum": "riverine_narrow_tributaries",
+      "expected_ref_sensor": "X-SAR CEMS DEL"
+    },
+    {
+      "event_id": "E9_Ecuador_EMSR789",
+      "emsr_candidates": ["EMSR789", "EMSR813", "EMSR939"],
+      "country": "Ecuador",
+      "continent": "South America",
+      "event_window": "2024-2026",
+      "target_biome_stratum": "equatorial_tropical_lowland_cropland",
+      "expected_ref_sensor": "VHR / X-SAR CEMS DEL/GRA"
+    },
+    {
+      "event_id": "E9_Nepal_EMSR927",
+      "emsr_candidates": ["EMSR927"],
+      "country": "Nepal",
+      "continent": "Asia",
+      "event_window": "2026-08",
+      "target_biome_stratum": "himalayan_braided_narrow_channels",
+      "expected_ref_sensor": "Pleiades Neo VHR / SAR"
+    },
+    {
+      "event_id": "E9_Portugal_EMSR861",
+      "emsr_candidates": ["EMSR861"],
+      "country": "Portugal",
+      "continent": "Europe",
+      "event_window": "2026-01",
+      "target_biome_stratum": "coastal_estuary_periurban_lt5m",
+      "expected_ref_sensor": "VHR / SAR CEMS DEL (Portuguese AOIs strictly disjoint from Spain)"
+    }
+  ]
+}

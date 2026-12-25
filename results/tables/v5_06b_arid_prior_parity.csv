@@ -1,0 +1,5 @@
+model,mode,ood113_temp_iou,ood113_ece,e7_all8_macro_iou,e7_non_s2_7_macro_iou,w2w_morocco_gfm_valid,w2w_morocco_playa_fpr,dry16_mean_fpr,dry16_arid_fpr
+M2_AridPrior,s1_only,0.48896,0.04423,0.52515,0.52016,0.22196,0.52868,0.19156,0.57459
+M2_AridPrior,s1_s2_cloud_filtered,0.76456,0.01315,0.52201,0.48591,0.63547,0.0898,0.00652,0.0
+M3_AridPrior,s1_only,0.48051,0.04746,0.52175,0.5182,0.20457,0.58522,0.20765,0.59249
+M3_AridPrior,s1_s2_cloud_filtered,0.76364,0.01307,0.51682,0.48098,0.64118,0.08771,0.00666,0.0

@@ -1,2 +1,0 @@
-site_id,s1_date,s2_date,emsr_zips,common_valid_px,s2_water_px,emsr_flood_px,gfm_flood_px,s2_vs_emsr_iou,s2_in_emsr_frac,emsr_in_s2_frac,emsr_minus_s2_px,s2_minus_emsr_px,gfm_vs_s2_common_iou,gfm_vs_emsr_common_iou
-W2W_Crop_Thessaly_EMSR692,2023-09-07,2023-09-10 (+3d),AOI02_MONIT04 / AOI03_MONIT03 / AOI05_MONIT01,6005772,1168962,2165620,1179524,0.5177597879330481,0.9731197421301976,0.5252722084206832,1028080,31422,0.6757314615533695,0.5615353275848021

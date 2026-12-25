@@ -1,0 +1,294 @@
+{
+  "schema_version": "v5_08_pre_unseal_audit_proof_v1",
+  "audit_utc": "2026-12-25T12:10:24Z",
+  "e9_bytes_on_disk_before_unseal": 0,
+  "e9_files_found_before_unseal": [],
+  "policy_lock": "ZERO retraining, threshold adjustment, or temperature refitting permitted after this timestamp.",
+  "v5_manifest_path": "outputs/tables/v5_frozen_models_manifest_pre_e9.json",
+  "v5_manifest_sha256": "24ae462a4f04b177f88e3d78c15cbc3b4bf8ee78ced7d42bf9063b5142bece9c",
+  "v5_checkpoints_verified_count": 33,
+  "v4_snapshot_path": "docs/v4.7-rse-baseline_snapshot.json",
+  "v4_snapshot_artifacts_verified_count": 16,
+  "v4_dofa_and_published_verified": {
+    "D4_RS_Foundation": {
+      "42": {
+        "path": "outputs/checkpoints_v2/D4_RS_Foundation_seed42.pt",
+        "sha256": "47942aa4c574592f10b8ac59ab327907ddcbbfa1e435cfd8d6ea8e150143a0f4",
+        "T_s1": 1.367602975104573,
+        "T_mm": 1.1509767515383253
+      },
+      "43": {
+        "path": "outputs/checkpoints_v2/D4_RS_Foundation_seed43.pt",
+        "sha256": "25794071280368c8d996eb5e820985e88232b6c3585d03102fd3475c5d140cb2",
+        "T_s1": 1.4724644674502603,
+        "T_mm": 1.2595998421917038
+      },
+      "44": {
+        "path": "outputs/checkpoints_v2/D4_RS_Foundation_seed44.pt",
+        "sha256": "c019f14e91000c9bfb0f8213cfd3711fe6424f635588143365de19544ab7e9a4",
+        "T_s1": 1.5936498911401131,
+        "T_mm": 1.279247600760261
+      }
+    },
+    "Ours_Full_Published": {
+      "42": {
+        "path": "outputs/checkpoints_v2/Ours_Full_seed42.pt",
+        "sha256": "79b6011f0bebad77035fdedddc967919dd46cb83224f41f540acb2ec4f29dd8f",
+        "T_s1": 0.86941,
+        "T_mm": 0.70148
+      },
+      "43": {
+        "path": "outputs/checkpoints_v2/Ours_Full_seed43.pt",
+        "sha256": "2cb6ef370652f554fcdbe84b01eb07f544b2386fe094fdc4b2f337f897b3b6ec",
+        "T_s1": 0.85699,
+        "T_mm": 0.75591
+      },
+      "44": {
+        "path": "outputs/checkpoints_v2/Ours_Full_seed44.pt",
+        "sha256": "9cdc77a21df2f6ce7fec0e9c767a5cb830d4fec01da1f3cf0a6b1f75be1517c6",
+        "T_s1": 0.93938,
+        "T_mm": 0.74175
+      }
+    }
+  },
+  "v5_checkpoints_verified": {
+    "M0_Causal90d_LeanBase": {
+      "42": {
+        "path": "outputs/checkpoints_v5/M0_Causal90d_LeanBase_seed42.pt",
+        "sha256": "c6983e18074a1757138ac4cde91655ccc642e2783263412d7de29cf0ea38a10f",
+        "T_s1": 0.77583,
+        "T_mm": 0.5789
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/M0_Causal90d_LeanBase_seed43.pt",
+        "sha256": "dd0991cca5e8f3e6ab71c1b406e12b1034813a08db9e83773c508505d9c66c68",
+        "T_s1": 0.7031,
+        "T_mm": 0.53865
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/M0_Causal90d_LeanBase_seed44.pt",
+        "sha256": "97733648aa18ea5411b2b7b7247616a418bcdfd577ba0489627fc35138bee3d7",
+        "T_s1": 0.88056,
+        "T_mm": 0.50516
+      }
+    },
+    "M1_Harmonic10ch_Base": {
+      "42": {
+        "path": "outputs/checkpoints_v5/M1_Harmonic10ch_Base_seed42.pt",
+        "sha256": "fcbf6e12c794bd02661cddb47ff7914b76f5b8a3f4b2c679dd9b72f9ebd79f44",
+        "T_s1": 1.32731,
+        "T_mm": 0.94464
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/M1_Harmonic10ch_Base_seed43.pt",
+        "sha256": "1efdea6ad79010b900945fdfa99bb81d562540784225b1fa256469399dad251d",
+        "T_s1": 1.26129,
+        "T_mm": 0.88411
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/M1_Harmonic10ch_Base_seed44.pt",
+        "sha256": "9f018d1493f0bdac30398a65a14a493281abc104713456419c549da82b4d82aa",
+        "T_s1": 1.33707,
+        "T_mm": 0.93778
+      }
+    },
+    "M2_Harmonic_EdgeDAG": {
+      "42": {
+        "path": "outputs/checkpoints_v5/M2_Harmonic_EdgeDAG_seed42.pt",
+        "sha256": "9e69f0aea816c14c8dd4949ba4e5b85a8b7023d72c7fa2d6a10ca3fee7d4fa9a",
+        "T_s1": 1.33804,
+        "T_mm": 0.95257
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/M2_Harmonic_EdgeDAG_seed43.pt",
+        "sha256": "ffc5596f33b55544aaf47f90d77169a89d8b71a7c867caabb502452bccb98685",
+        "T_s1": 1.3595,
+        "T_mm": 0.94001
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/M2_Harmonic_EdgeDAG_seed44.pt",
+        "sha256": "04f397db5b4e7e924b2a417fe63035afcd0df0e023f6e335051cbe5a5dcb8d67",
+        "T_s1": 1.32921,
+        "T_mm": 0.90531
+      }
+    },
+    "M2b_PureDEM_Supernode": {
+      "42": {
+        "path": "outputs/checkpoints_v5/M2b_PureDEM_Supernode_seed42.pt",
+        "sha256": "b66ebc70f7275fa85cffa678670d9cff37a395650611c328d216b0be9e3f5bf1",
+        "T_s1": 1.3611,
+        "T_mm": 0.94556
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/M2b_PureDEM_Supernode_seed43.pt",
+        "sha256": "6ef83acebef0e731a209f8e7ec4aeba6a587d1dc850eb0bb41cc48c934241e3e",
+        "T_s1": 1.35498,
+        "T_mm": 0.91468
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/M2b_PureDEM_Supernode_seed44.pt",
+        "sha256": "3404e983bfaef49e378f3ef195c8597352d44515352a234a47eec2ab3709ac6b",
+        "T_s1": 1.33198,
+        "T_mm": 0.93171
+      }
+    },
+    "M3_Harmonic_EdgeDAG_FFT": {
+      "42": {
+        "path": "outputs/checkpoints_v5/M3_Harmonic_EdgeDAG_FFT_seed42.pt",
+        "sha256": "4df6281073fdf92663bc11a14a6e540be1c3f0c2f343a4b76feb1c3f80c03460",
+        "T_s1": 1.33037,
+        "T_mm": 0.92751
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/M3_Harmonic_EdgeDAG_FFT_seed43.pt",
+        "sha256": "8ae8fc4e63ce8f1f7f3a96a6ec3c0ca1340968ab81587f9c1813a5048e7edd53",
+        "T_s1": 1.27086,
+        "T_mm": 0.89631
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/M3_Harmonic_EdgeDAG_FFT_seed44.pt",
+        "sha256": "9d20241c59df988b493892c8f97b2cbf6bf4f80eb71fe9bc67349845fd19a6f2",
+        "T_s1": 1.35007,
+        "T_mm": 0.94763
+      }
+    },
+    "M4_HydroFloodNet_V5": {
+      "42": {
+        "path": "outputs/checkpoints_v5/M4_HydroFloodNet_V5_seed42.pt",
+        "sha256": "3bdc07a95594f31bb27dc01f19795d5d317d4f0b3136fdb63bfbe43466790d6b",
+        "T_s1": 1.32741,
+        "T_mm": 0.92501
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/M4_HydroFloodNet_V5_seed43.pt",
+        "sha256": "bb2f174e67220f61a8bae0d1fd8837724f67ed1c7711e81d81c47216b6f2324d",
+        "T_s1": 1.35708,
+        "T_mm": 0.93514
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/M4_HydroFloodNet_V5_seed44.pt",
+        "sha256": "d45d58d7870f935e60d04e76249d69c429633f7c8f9d90d060aded28ced8e452",
+        "T_s1": 1.38318,
+        "T_mm": 0.94124
+      }
+    },
+    "M4_Scratch": {
+      "42": {
+        "path": "outputs/checkpoints_v5/M4_Scratch_seed42.pt",
+        "sha256": "dcc7ebd1a5778cecc4816c43353b29f0d9b1663e1d87571982741ce5fdbc4905",
+        "T_s1": 0.84411,
+        "T_mm": 0.63753
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/M4_Scratch_seed43.pt",
+        "sha256": "b44b2e8e1930abb085566ab3d728e45403188b4c5b9c2026734ae8846a7e3ece",
+        "T_s1": 0.7386,
+        "T_mm": 0.61635
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/M4_Scratch_seed44.pt",
+        "sha256": "bd44d50cd3618f9c4da8d75e429a7418959ef52c833923f8eb250b05a1871e80",
+        "T_s1": 0.727,
+        "T_mm": 0.4883
+      }
+    },
+    "SegFormer_B2_V5_10ch": {
+      "42": {
+        "path": "outputs/checkpoints_v5/SegFormer_B2_V5_10ch_seed42.pt",
+        "sha256": "35b8b77167fe9fc32c64beb5ac8c97d3076b7f624f99fae67e38865a58c31172",
+        "T_s1": 1.55507,
+        "T_mm": 1.23499
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/SegFormer_B2_V5_10ch_seed43.pt",
+        "sha256": "6ec1596bfe29708180d42581ec38841f8c9728176b12e50f32567c8e59d48dce",
+        "T_s1": 1.45563,
+        "T_mm": 1.27237
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/SegFormer_B2_V5_10ch_seed44.pt",
+        "sha256": "819f4b66ace8543e1b88af91cd9c0846257c301ecbced74d26f96aa7519f9fd3",
+        "T_s1": 1.47848,
+        "T_mm": 1.22437
+      }
+    },
+    "ConvNeXt_UPerNet_V5_10ch": {
+      "42": {
+        "path": "outputs/checkpoints_v5/ConvNeXt_UPerNet_V5_10ch_seed42.pt",
+        "sha256": "7ea239f1cfff5ea9e72f073117056d6d6ec0dcc8cbdeffabd2491b1d29b8c902",
+        "T_s1": 1.38138,
+        "T_mm": 1.15241
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/ConvNeXt_UPerNet_V5_10ch_seed43.pt",
+        "sha256": "67d522680f691fc3a98363a9a27b68526d57c52dff205b5705c8644812de4e35",
+        "T_s1": 1.4791,
+        "T_mm": 1.22748
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/ConvNeXt_UPerNet_V5_10ch_seed44.pt",
+        "sha256": "798fbb868f44b151ee424d88db83f1f1e73e7d28387486809bd2fc5610acbcf5",
+        "T_s1": 1.50668,
+        "T_mm": 1.14864
+      }
+    },
+    "M4b_HydroFloodNet_V5": {
+      "42": {
+        "path": "outputs/checkpoints_v5/M4b_HydroFloodNet_V5_seed42.pt",
+        "sha256": "1bc0f68ddf1c28ad77acc2843d75b03238b9b1c76e8749d640a800bf22f2593b",
+        "T_s1": 1.32207,
+        "T_mm": 0.9289
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/M4b_HydroFloodNet_V5_seed43.pt",
+        "sha256": "8e3f61de0beb8e4074a65a959f1a51b612bc194e7a0ab3ac689777933cab4317",
+        "T_s1": 1.25849,
+        "T_mm": 0.89537
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/M4b_HydroFloodNet_V5_seed44.pt",
+        "sha256": "5eba8810c8c41701af63ef660c0d38f507578fc72e04a530040ff640cda50d29",
+        "T_s1": 1.34431,
+        "T_mm": 0.94913
+      }
+    },
+    "M4c_HydroFloodNet_V5": {
+      "42": {
+        "path": "outputs/checkpoints_v5/M4c_HydroFloodNet_V5_seed42.pt",
+        "sha256": "ba4969a6fcc1db4fd4535de7dc3b4c59953918720041fc931d6915030bce1b62",
+        "T_s1": 1.37968,
+        "T_mm": 0.9288
+      },
+      "43": {
+        "path": "outputs/checkpoints_v5/M4c_HydroFloodNet_V5_seed43.pt",
+        "sha256": "c1add2524a301b7d30d87c79659aa62579953076db37d7ebd7cdd7c8958eac9c",
+        "T_s1": 1.31067,
+        "T_mm": 0.89513
+      },
+      "44": {
+        "path": "outputs/checkpoints_v5/M4c_HydroFloodNet_V5_seed44.pt",
+        "sha256": "1ff2b9f6fa64f603861259a8ec3a9497c199ad3b7ed9c8b828086d62eb4956bd",
+        "T_s1": 1.41152,
+        "T_mm": 0.94915
+      }
+    }
+  },
+  "v4_baseline_artifacts_verified": {
+    "AGENTS.md": "580ba3ad9188aae93e547edf6967183759e39d0eff06864c35e2200e444b905e",
+    "deliverables/V4_RSE_GO_NOGO_REPORT.md": "3f502b6746937f20959e0ff9daf465e8fbd94cfd6d6e98bbca742d1f294fc6c9",
+    "deliverables/release_package/SHA256SUMS.txt": "642d0e5671c2b44e0aebc3b3c74e0824eb19feeb52b850cc456904c80d3aae69",
+    "outputs/tables/v4_3_frozen_models_manifest.json": "ac5fe938f9b50a3275b82c85b3a6caae2cb58a75f1bb832b37058d94bc0fddff",
+    "outputs/tables/v4_3_master_stats_ledger.csv": "b514d0e8b3499df9414f523a2988e43fc5706fddf028833b996dddb14af1c4fa",
+    "outputs/tables/v4_3_e7_summary.csv": "7d76fe2859123758b55c82a9f387da0f4504d96dbfe1d801ef9be95b06a19432",
+    "outputs/tables/v4_3_e8_harmonic_arid.csv": "9de1de8e9cd0946b4165c7b650e6ee8d3ff799a324ab9a561803ae688f15b535",
+    "outputs/tables/v4_2_e3_d8_topology_audit.csv": "35d7cd6cd97dc47b7dcc884362d38d3a18e6d441c60cb310be8678f240ee3c37",
+    "outputs/tables/v4_3_w2w_latency_audit.csv": "d06053da79bacb3b225de164a610a8966e7b5c2053361415ed47528761b52194",
+    "outputs/tables/v4_11_parity_audit.json": "18db728b64e325bbf4fb3b9b78d5f1d780511b1e59076912d125fd3de115547b",
+    "manuscript/manuscript.tex": "f50d79c3ca0480af05ba6a220c143ecde1678b27da42ef3b594fde5877ad31fc",
+    "manuscript/generated_macros.tex": "1063633b37623ebc31eb8749242b87f29ac22b15ba6778546c0fa7f4c3bcfa16",
+    "manuscript/tables/tabS02.tex": "da0f8c3f2078d1c1f583f76ffb754c34174eb90e2dd246e40852fe540e9f8452",
+    "scripts/models_v2/hydro_flood_net_v2.py": "31e88f1ce04c0af205805084e021c2e32c58c0e3a3ffa1c2fcceb9a691a873ba",
+    "scripts/models_v2/hydro_graph_v2.py": "dae2478327cc3bd71f84cf6a27264f83932e79084b64d76b90e90af71d547de1",
+    "scripts/models_v2/physics_gates_v2.py": "dca5333db05d3549192ea75b8d9b934de479273822286de2b8bad9dce18e3846"
+  }
+}

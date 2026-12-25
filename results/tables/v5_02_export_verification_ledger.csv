@@ -1,0 +1,6 @@
+split,n_files,export_disk_mb,dag_cache_disk_mb,total_nan_inf,max_kahn_cycle_rate,mean_dag_edges_per_unit,cold_start_units,elapsed_s
+handlabeled,446,5109.75,106.77,0,0.0,918.8,0,116.0
+external_e7,8,348.88,7.19,0,0.0,3891.4,0,7.4
+wall_to_wall,4,1157.51,22.53,0,0.0,24481.0,1,24.0
+dry_control_16,16,274.76,3.82,0,0.0,920.3,0,4.3
+weak_pretrain,2093,12101.75,495.71,0,0.0,923.1,17,500.5

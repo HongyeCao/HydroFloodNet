@@ -1,0 +1,7 @@
+scene_id,event_id,country,biome,dry_s1_date,dry_s2_date,delta_t_s2_s1_d,n_same_3yr_global,s2_clear_frac
+E9_Czechia_EMSR756_dry,E9_Czechia_EMSR756,Czechia,agricultural_periurban_floodplain,2024-07-29,2024-07-30,1,98,0.98
+E9_Slovakia_EMSR757_dry,E9_Slovakia_EMSR757,Slovakia,riverine_narrow_tributaries,2024-07-29,2024-07-30,1,105,0.9948
+E9_Ecuador_EMSR789_dry,E9_Ecuador_EMSR789,Ecuador,equatorial_tropical_coastal_cropland,2025-01-22,2025-01-23,1,86,0.9842
+E9_Portugal_EMSR864_dry,E9_Portugal_EMSR864,Portugal,coastal_estuary_floodplain_lt5m,2025-12-27,2025-12-29,2,108,0.9999
+E9_Albania_EMSR856_dry,E9_Albania_EMSR856,Albania,mediterranean_coastal_delta_lt5m,2025-11-29,2025-11-29,0,110,1.0
+E9_Croatia_EMSR768_dry,E9_Croatia_EMSR768,Croatia,temperate_riverine_confluence,2024-08-15,2024-08-12,-3,103,0.9998
