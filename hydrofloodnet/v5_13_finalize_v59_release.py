@@ -347,7 +347,7 @@ title: "{NEW_TITLE}"
 authors:
   - family-names: "Cao"
     given-names: "Hongye"
-    orcid: "https://orcid.org/0009-0005-9729-1207"
+    orcid: "https://orcid.org/0000-0002-3830-1461"
     affiliation: "School of Geography and Environment, Xianyang Normal University; College of Geological Engineering and Geomatics, Chang'an University"
     email: "caohy@chd.edu.cn"
 repository-code: "{NEW_GITHUB_URL}"
@@ -372,7 +372,7 @@ keywords:
         "creators": [{
             "name": "Cao, Hongye",
             "affiliation": "School of Geography and Environment, Xianyang Normal University; College of Geological Engineering and Geomatics, Chang'an University",
-            "orcid": "0009-0005-9729-1207",
+            "orcid": "0000-0002-3830-1461",
         }],
         "license": "MIT",
         "keywords": [
@@ -414,7 +414,7 @@ SOFTWARE.
 
 **{NEW_TITLE}**
 
-**Author:** Hongye Cao<sup>a,b,*</sup> (`caohy@chd.edu.cn`, ORCID: [0009-0005-9729-1207](https://orcid.org/0009-0005-9729-1207))
+**Author:** Hongye Cao<sup>a,b,*</sup> (`caohy@chd.edu.cn`, ORCID: [0000-0002-3830-1461](https://orcid.org/0000-0002-3830-1461))
 <sup>a</sup> School of Geography and Environment, Xianyang Normal University, Xianyang 712000, China
 <sup>b</sup> College of Geological Engineering and Geomatics, Chang'an University, Xi'an 710054, China
 

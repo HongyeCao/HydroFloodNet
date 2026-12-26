@@ -2,7 +2,7 @@
 
 **HydroFloodNet: Physics-guided Sentinel-1/2 fusion with harmonic radar invariants and cycle-free terrain graphs for cross-disaster flood mapping**
 
-**Author:** Hongye Cao<sup>a,b,*</sup> (`caohy@chd.edu.cn`, ORCID: [0009-0005-9729-1207](https://orcid.org/0009-0005-9729-1207))
+**Author:** Hongye Cao<sup>a,b,*</sup> (`caohy@chd.edu.cn`, ORCID: [0000-0002-3830-1461](https://orcid.org/0000-0002-3830-1461))
 <sup>a</sup> School of Geography and Environment, Xianyang Normal University, Xianyang 712000, China
 <sup>b</sup> College of Geological Engineering and Geomatics, Chang'an University, Xi'an 710054, China
 
